@@ -17,17 +17,24 @@ SEMI AUTOMATED|8|
 ORGANISED|7|
 
 
+5.2 JUSTIFICATION FOR SCORES GIVEN
+DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE  
+-- | -- |-- | -- |
+2|||||
 
 
 
 
+3||||||
 
 
 
-## PRODUCT ARCHITECTURE
-### function clustering
-![clusterinh](https://github.com/E-Division-2023-2024-Odd/Repo-12/assets/148001705/f2a3b7fd-c99a-4607-b6b8-691a0882f2c6)
+
+4|||||
 
 
+
+
+5|||||
 
 
