@@ -10,11 +10,11 @@ ORGANISED|7
 5.1 PUGH CHART
 DESIGN OBJECTIVE | WEIGHTS | DESIGN 1| DESIGN 2 | DESIGN 3| DESIGN 4| DESIGN 5|
 -- | -- |-- | -- |-- | -- |-- |
-EASY TO USE|7|    |    |  + | |
-PORTABLE|6|        |    |  ++|  |
-ACCURATE AND SHIFT|7|   | | -|  |
-SEMI AUTOMATED|8|        ||||
-ORGANISED|7|
+EASY TO USE|7|    | ++   |   | |
+PORTABLE|6|        | +   |  |  |
+ACCURATE AND SHIFT|7|   |- | |  |
+SEMI AUTOMATED|8|        |+|||
+ORGANISED|7|             |-|
 
 
 
