@@ -18,3 +18,16 @@ ORGANISED|7|
 
 
 
+
+
+
+
+
+
+## PRODUCT ARCHITECTURE
+### function clustering
+![clusterinh](https://github.com/E-Division-2023-2024-Odd/Repo-12/assets/148001705/f2a3b7fd-c99a-4607-b6b8-691a0882f2c6)
+
+
+
+
