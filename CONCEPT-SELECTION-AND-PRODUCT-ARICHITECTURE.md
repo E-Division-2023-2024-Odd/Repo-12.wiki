@@ -21,14 +21,8 @@ ORGANISED|7|
 DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE  
 -- | -- |-- | -- |
 2|||||
-3||||||
+3||||| 
 4|||||
 5|||||
 
 
-
-
-
-# PRODUCT ARCHITECTURE
-### FUNCTION CLUSTERING
-![clusterinh](https://github.com/E-Division-2023-2024-Odd/Repo-12/assets/148001705/89dc9808-493f-4678-b86a-c5b9c283f903)
