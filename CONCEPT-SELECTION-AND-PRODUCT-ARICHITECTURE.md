@@ -10,11 +10,11 @@ ORGANISED|7
 5.1 PUGH CHART
 DESIGN OBJECTIVE | WEIGHTS | DESIGN 1| DESIGN 2 | DESIGN 3| DESIGN 4| DESIGN 5|
 -- | -- |-- | -- |-- | -- |-- |
-EASY TO USE|7|    | ++   |   | |
-PORTABLE|6|        | +   |  |  |
-ACCURATE AND SHIFT|7|   |- | |  |
-SEMI AUTOMATED|8|        |+|||
-ORGANISED|7|             |-|
+EASY TO USE|7|    | ++   |   | |-|
+PORTABLE|6|        | +   |  |  |-|
+ACCURATE AND SWIFT|7|   |- | |  |-|
+SEMI AUTOMATED|8|        |+|||+|
+ORGANISED|7|             |-|    |
 
 
 
@@ -22,21 +22,12 @@ ORGANISED|7|             |-|
 5.2 JUSTIFICATION FOR SCORES GIVEN
 DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE  
 -- | -- |-- | -- |
-2|EASY TO USE|++|IT IS EASY TO USE COMPARE TO DATAM||
+2|||||
 3||||| 
 4|||||
 5|||||
-## SELECTED DESIGN
-![fff](https://github.com/E-Division-2023-2024-Odd/Repo-12/assets/148001705/49a42628-14a8-447f-b964-653e74c7bb64)
 
 # PRODUCT ARCHITECTURE
 ## FUNCTION CLUSTERING
 ![clusterinh](https://github.com/E-Division-2023-2024-Odd/Repo-12/assets/148001705/d8ea9b98-0113-4acb-95aa-386130c46517)
-
-## SUBSYSTEM
-SL.NO|SUBSYSTEM|
---|--|
-1|DISPENSING|
-2|USER INPUTS|
-3|COLLECTION|
 
