@@ -10,10 +10,10 @@ ORGANISED|7
 5.1 PUGH CHART
 DESIGN OBJECTIVE | WEIGHTS | DESIGN 1| DESIGN 2 | DESIGN 3| DESIGN 4| DESIGN 5|
 -- | -- |-- | -- |-- | -- |-- |
-EASY TO USE|7|    |    |   | |
-PORTABLE|6|        |    |  |  |
-ACCURATE AND SHIFT|7|   | | |  |
-SEMI AUTOMATED|8|
+EASY TO USE|7|    |    |  + | |
+PORTABLE|6|        |    |  ++|  |
+ACCURATE AND SHIFT|7|   | | -|  |
+SEMI AUTOMATED|8|        ||||
 ORGANISED|7|
 
 
@@ -31,9 +31,3 @@ DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE
 ## FUNCTION CLUSTERING
 ![clusterinh](https://github.com/E-Division-2023-2024-Odd/Repo-12/assets/148001705/d8ea9b98-0113-4acb-95aa-386130c46517)
 
-## SUBSYSTEM LIST
-SL.NO |SUBSYSTEM|
---|--|
-1|DISPENSING|
-2|USER INPUTS|
-3|COLLECTION|
