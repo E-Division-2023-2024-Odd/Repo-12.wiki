@@ -21,20 +21,8 @@ ORGANISED|7|
 DESIGN NO. | OBJECTIVE | SCORE ALLOCATED | JUSTIFICATION FOR THE SCORE  
 -- | -- |-- | -- |
 2|||||
-
-
-
-
 3||||||
-
-
-
-
 4|||||
-
-
-
-
 5|||||
 
 
